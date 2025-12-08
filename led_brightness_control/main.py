@@ -39,8 +39,6 @@ while True:
         # arduinoData.write(ranstr.encode())
 
                 
-        
-
     ctime = time.time()
     fps = 1/(ctime-ptime)
     ptime=ctime

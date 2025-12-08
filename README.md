@@ -4,7 +4,7 @@ A comprehensive computer vision project suite featuring MediaPipe-powered hand t
 
 ## 🎯 Overview
 
-This repository contains two main projects that demonstrate real-time hand gesture recognition and hardware communication. The collection showcases practical applications of computer vision in controlling physical devices through intuitive hand movements.
+This repository contains three main projects that demonstrate real-time hand gesture recognition and hardware communication. The collection showcases practical applications of computer vision in controlling physical devices through intuitive hand movements.
 
 ## 📁 Project Structure
 
@@ -12,6 +12,7 @@ This repository contains two main projects that demonstrate real-time hand gestu
 hand_tracking/
 ├── led_brightness_control/     # LED brightness control via finger distance
 ├── seven_segment_display/      # Finger counting with Arduino display
+├── air_drawing_oled/           # Air drawing with OLED display
 └── examples/                   # Basic hand tracking examples
 ```
 
@@ -35,6 +36,16 @@ Advanced finger counting system that accurately detects raised fingers (0-5) and
 - Real-time counting algorithm
 - Manual data testing utility
 
+### Air Drawing OLED
+Interactive air drawing application that tracks hand gestures to create drawings in mid-air and displays them on an Arduino-connected OLED screen. Draw with your index finger, erase with two fingers, and clear with all five fingers.
+
+**Key Features:**
+- Real-time air drawing with finger tracking
+- 128x64 OLED display output
+- Multi-gesture controls (draw, erase, clear)
+- Coordinate mapping and JSON communication
+- Gesture smoothing for stable detection
+
 ### Example Scripts
 Educational implementations including minimal MediaPipe setups, custom module usage demonstrations, and library testing utilities for learning and development.
 
@@ -56,6 +67,7 @@ pip install opencv-python mediapipe numpy pyserial
 - Arduino Uno/Nano
 - LEDs and resistors (for brightness control project)
 - Seven-segment display (for counting project)
+- SSD1306 OLED Display 128x64 (for air drawing project)
 - Breadboard and jumper wires
 - USB cable for serial communication
 
@@ -77,11 +89,13 @@ pip install opencv-python mediapipe numpy pyserial
 
 ## 🎮 Applications
 
-- Interactive installations
+- Interactive installations and art projects
 - Gesture-controlled lighting systems
 - Educational computer vision projects
-- IoT prototyping
+- IoT prototyping and smart home control
 - Human-computer interaction research
+- Air drawing and virtual whiteboard systems
+- Touchless interfaces for public spaces
 
 ## 📖 Usage
 
